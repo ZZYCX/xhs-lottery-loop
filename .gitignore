@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.Python
+
+# Local processing records contain chat-derived data
+xhs-lottery-state*.json
+lottery_state.json
+*.tmp
+
+.DS_Store
